@@ -1,0 +1,92 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram name="Page-1" id="aaaa8250-4180-3840-79b5-4cada1eebb92">
+    <mxGraphModel dx="1010" dy="425" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" background="none" math="0" shadow="0" adaptiveColors="simple">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="NwTIUJ1DocyijNGUE-rC-174" value="" style="whiteSpace=wrap;html=1;shape=mxgraph.basic.cloud_rect;rounded=1;" parent="1" vertex="1">
+          <mxGeometry x="610" y="480" width="920" height="380" as="geometry" />
+        </mxCell>
+        <mxCell id="NwTIUJ1DocyijNGUE-rC-135" value="AWS" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;rounded=1;" parent="1" vertex="1">
+          <mxGeometry x="690" y="490" width="170" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="NwTIUJ1DocyijNGUE-rC-124" value="" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.volume;fillColor=#E05243;gradientColor=none;rounded=1;" parent="1" vertex="1">
+          <mxGeometry x="900" y="670" width="62.5" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="NwTIUJ1DocyijNGUE-rC-131" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;flowAnimation=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="900" y="715" as="targetPoint" />
+            <mxPoint x="690" y="920" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="685" y="722.5" />
+              <mxPoint x="900" y="722.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NwTIUJ1DocyijNGUE-rC-132" value="envia arquivo" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];rounded=1;" parent="NwTIUJ1DocyijNGUE-rC-131" vertex="1" connectable="0">
+          <mxGeometry x="-0.3944" y="-1" relative="1" as="geometry">
+            <mxPoint x="14" y="-76" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NwTIUJ1DocyijNGUE-rC-143" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;flowAnimation=1;" parent="1" source="NwTIUJ1DocyijNGUE-rC-126" target="NwTIUJ1DocyijNGUE-rC-125" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="NwTIUJ1DocyijNGUE-rC-125" value="" style="verticalLabelPosition=bottom;aspect=fixed;html=1;shape=mxgraph.salesforce.web;fillColorStyles=fillColor2,fillColor3,fillColor4;fillColor2=#032d60;fillColor3=#0d9dda;fillColor4=#ffffff;fillColor=none;strokeColor=none;rounded=1;" parent="1" vertex="1">
+          <mxGeometry x="666.5" y="929.9999999999999" width="90" height="71.1" as="geometry" />
+        </mxCell>
+        <mxCell id="NwTIUJ1DocyijNGUE-rC-126" value="" style="html=1;outlineConnect=0;whiteSpace=wrap;fillColor=#ffff99;verticalLabelPosition=bottom;verticalAlign=top;align=center;shape=mxgraph.archimate3.actor;rounded=1;" parent="1" vertex="1">
+          <mxGeometry x="940" y="922.05" width="82.5" height="87" as="geometry" />
+        </mxCell>
+        <mxCell id="NwTIUJ1DocyijNGUE-rC-169" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="NwTIUJ1DocyijNGUE-rC-144" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1140.8450000000003" y="570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NwTIUJ1DocyijNGUE-rC-144" value="" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;strokeWidth=1;align=center;outlineConnect=0;dashed=0;outlineConnect=0;shape=mxgraph.aws3d.application_server;fillColor=#ECECEC;strokeColor=#5E5E5E;aspect=fixed;strokeColor2=#292929;rounded=1;" parent="1" vertex="1">
+          <mxGeometry x="1090.01" y="652.5" width="96.71" height="97.5" as="geometry" />
+        </mxCell>
+        <mxCell id="NwTIUJ1DocyijNGUE-rC-153" value="D-EBS" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="902.5" y="755" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="NwTIUJ1DocyijNGUE-rC-156" value="" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;flowAnimation=1;" parent="1" edge="1">
+          <mxGeometry width="100" relative="1" as="geometry">
+            <mxPoint x="1090" y="720" as="sourcePoint" />
+            <mxPoint x="970" y="720" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NwTIUJ1DocyijNGUE-rC-157" value="EC2" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1115.84" y="763.75" width="50" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="NwTIUJ1DocyijNGUE-rC-160" value="" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.volume;fillColor=#E05243;gradientColor=none;rounded=1;" parent="1" vertex="1">
+          <mxGeometry x="1330" y="660" width="62.5" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="NwTIUJ1DocyijNGUE-rC-161" value="" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;flowAnimation=1;" parent="1" edge="1">
+          <mxGeometry width="100" relative="1" as="geometry">
+            <mxPoint x="1191.67" y="720" as="sourcePoint" />
+            <mxPoint x="1331.67" y="720.5" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NwTIUJ1DocyijNGUE-rC-162" value="E-EBS" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="1330" y="758" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="NwTIUJ1DocyijNGUE-rC-163" value="" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.rds;fillColor=#2E73B8;gradientColor=none;rounded=1;" parent="1" vertex="1">
+          <mxGeometry x="1270" y="529.5" width="72" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="NwTIUJ1DocyijNGUE-rC-164" value="" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;flowAnimation=1;" parent="1" edge="1">
+          <mxGeometry width="100" relative="1" as="geometry">
+            <mxPoint x="1150" y="570" as="sourcePoint" />
+            <mxPoint x="1265.84" y="569.5" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NwTIUJ1DocyijNGUE-rC-167" value="RDS" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];rounded=1;" parent="NwTIUJ1DocyijNGUE-rC-164" vertex="1" connectable="0">
+          <mxGeometry x="-0.3448" y="1" relative="1" as="geometry">
+            <mxPoint x="-48" y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
